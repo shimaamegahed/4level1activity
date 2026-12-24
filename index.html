@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173b57">
+<title>4Level1 | English Learning</title>
+<style>
+:root{--navy:#173b57;--blue:#28658a;--ink:#1d2a35;--muted:#657482;--bg:#f4f7f9;--line:#dce5eb;--pale:#eaf2f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:22px max(20px,calc((100% - 1080px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-size:1.5rem;font-weight:800;letter-spacing:.3px}.tag{font-size:.9rem;color:#d8e5ec}
+main{max-width:1080px;margin:30px auto;padding:0 18px}.intro,.level{background:#fff;border:1px solid var(--line);border-radius:15px}
+.intro{padding:25px;margin-bottom:20px}.intro h1{margin:0 0 7px;font-size:clamp(1.7rem,4vw,2.3rem)}.muted{color:var(--muted)}
+.section-title{margin:25px 0 12px;font-size:1.2rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.level{padding:18px;display:flex;flex-direction:column;gap:9px;min-height:175px}.level h2{font-size:1.15rem;margin:0}.level p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.num{width:35px;height:35px;border-radius:10px;background:var(--pale);color:var(--navy);display:grid;place-items:center;font-weight:800}
+a.btn{display:inline-block;text-decoration:none;text-align:center;background:var(--navy);color:white;border-radius:9px;padding:9px 13px;font-weight:650}
+a.btn.disabled{background:#e9eef2;color:#71808b;pointer-events:none}
+.note{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px;margin-top:20px;color:var(--muted);font-size:.9rem}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:25px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding:17px 18px}.tag{display:none}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.level{min-height:145px}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">4Level1</div><div class="tag">Your English learning space</div></div><div class="tag">Learn at your own pace</div></header>
+<main>
+<section class="intro">
+<h1>Build your English, one lesson at a time.</h1>
+<p class="muted">Choose a learning pathway below. Practise vocabulary, grammar, speaking, listening and reading at your own pace.</p>
+</section>
+<h2 class="section-title">Literacy programmes</h2>
+<section class="grid">
+<article class="level"><div class="num">L1</div><h2>Literacy 1</h2><p>Build essential literacy and beginner English foundations.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+<article class="level"><div class="num">L2</div><h2>Literacy 2</h2><p>Develop basic reading, writing and everyday communication.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+<article class="level"><div class="num">L3</div><h2>Literacy 3</h2><p>Practise practical English through themed lessons and activities.</p><a class="btn" href="./literacy3/">Open Literacy 3</a></article>
+</section>
+<h2 class="section-title">English levels</h2>
+<section class="grid">
+<article class="level"><div class="num">1</div><h2>Level 1</h2><p>Start developing your English communication skills.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+<article class="level"><div class="num">2</div><h2>Level 2</h2><p>Build confidence with everyday English.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+<article class="level"><div class="num">3</div><h2>Level 3</h2><p>Expand your vocabulary and use more varied language.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+<article class="level"><div class="num">4</div><h2>Level 4</h2><p>Improve fluency and accuracy in familiar situations.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+<article class="level"><div class="num">5</div><h2>Level 5</h2><p>Develop stronger communication and comprehension skills.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+<article class="level"><div class="num">6</div><h2>Level 6</h2><p>Work towards confident, independent English use.</p><a class="btn disabled" href="#" aria-disabled="true">Coming soon</a></article>
+</section>
+<div class="note">No student account is required. Learning activities can be opened directly from this website. More lessons will be added as each level is developed.</div>
+</main><footer>4Level1 · Practical English learning for everyone.</footer>
+</body></html>
